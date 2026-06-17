@@ -94,6 +94,7 @@
     <Compile Include="SAP\DIAPI\DIConnection.cs" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="log4net" Version="3.3.0" />
     <None Include="app.config" />
     <None Include="packages.config" />
   </ItemGroup>
